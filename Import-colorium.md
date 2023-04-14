@@ -9,7 +9,7 @@ colorium('Hello world!').blue.log();
 ### Commonjs
 
 ```js
-const colorium = require('./production/colorium.cjs');
+const colorium = require('colorium');
 
 colorium('Hello world!').blue.log();
 ```
