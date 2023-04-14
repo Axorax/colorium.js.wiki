@@ -1,0 +1,10 @@
+* reset
+* bold
+* dim
+* italic
+* underline
+* blink
+* inverse
+* hidden
+* strike
+* overline
