@@ -4,5 +4,5 @@ npm i colorium
 
 ---
 
-<p align="center"><a href="https://www.patreon.com/axorax">support colorium</a></p>
+<h3 align="center"><a href="https://www.patreon.com/axorax">support colorium</a></h3>
 <br>
